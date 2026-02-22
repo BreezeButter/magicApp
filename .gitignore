@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Add agents
+!.github/
+!.github/agents/
+!.github/agents/*
